@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h2 {
+  color: red;
+  border: solid red;
+}
+
+header {
+  background-color: chartreuse;
+  display: flex;
+  justify-content: flex-start;
+  justify-content: flex-end;
+}
+
+h1 {
+  border: solid rgb(250, 8, 8);
+}
+
+nav {
+  border: solid red;
+}/*# sourceMappingURL=style.css.map */
