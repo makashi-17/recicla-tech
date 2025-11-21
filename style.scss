@@ -1,25 +1,120 @@
-* {
+$verde: #2ecc71;
+$cinza: #f5f5f5;
+$preto: #1f1f1f;
+// esse é di cria
+body {
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background: $cinza;
 }
 
-h2 {
-    color: red;
-    border: solid red;
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px 0;
 }
 
-header {
-    background-color: chartreuse;
-    display: flex;
-    justify-content: flex-start;
-    justify-content: flex-end;
+.btn {
+    display: inline-block;
+    background: $verde;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-h1 {
-    border: solid rgb(250, 8, 8);
+header.topo {
+    background: white;
+    .container {
+        text-align: center;
+        h1 {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        .btn {
+            display: inline-block;
+        }
+    }
 }
 
-nav {
-    border: solid red;
+.hero {
+    background: white;
+    padding: 40px 0;
+    .texto {
+        display: inline-block;
+        width: 55%;
+        vertical-align: top;
+        h2 {
+            margin-top: 0;
+        }
+    }
+    .hero-img {
+        display: inline-block;
+        width: 40%;
+        max-width: 350px;
+    }
+}
+
+.numeros {
+    background: white;
+    margin-top: 20px;
+    .item {
+        display: inline-block;
+        width: 30%;
+        text-align: center;
+        padding: 15px 0;
+    }
+}
+
+.como-funciona {
+    .box {
+        background: white;
+        width: 45%;
+        display: inline-block;
+        margin: 10px 2%;
+        padding: 15px;
+        border-radius: 10px;
+    }
+}
+
+.produtos {
+    text-align: center;
+    .card {
+        background: white;
+        width: 28%;
+        display: inline-block;
+        margin: 1%;
+        padding: 10px;
+        border-radius: 10px;
+        img {
+            width: 100%;
+            border-radius: 8px;
+        }
+    }
+}
+
+.depoimentos {
+    .box {
+        background: white;
+        width: 45%;
+        display: inline-block;
+        margin: 10px 2%;
+        padding: 15px;
+        border-radius: 10px;
+    }
+}
+
+.contato {
+    text-align: center;
+    .btn {
+        margin-top: 10px;
+    }
+}
+
+footer.rodape {
+    background: $preto;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
